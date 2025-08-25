@@ -25,7 +25,7 @@ import Selection from '../api/dom/Selection';
 import { isCaretNode } from './FormatContainer';
 import GetBookmark from '../bookmark/GetBookmark';
 import Editor from '../api/Editor';
-import { ApplyFormat, BlockFormat, FormatVars, InlineFormat, SelectorFormat } from '../api/fmt/Format';
+import { ApplyFormat, BlockFormat, InlineFormat, SelectorFormat } from '../api/fmt/Format';
 
 const each = Tools.each;
 
